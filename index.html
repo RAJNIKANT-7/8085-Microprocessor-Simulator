@@ -43,8 +43,8 @@
 @media(prefers-reduced-motion:reduce){.chip,.device:before,.chip:after,.hero-note:after{animation:none!important}}
 
 /* Secret exam-mode unlock */
-.secret-unlock{border:0;background:transparent;color:#a99b8b;opacity:.22;font:8px Manrope;letter-spacing:.12em;cursor:pointer;padding:8px 10px;transition:opacity .2s}
-.secret-unlock:hover{opacity:.8}
+.secret-unlock{flex:0 0 30px;width:30px;height:30px;border:1px solid #bba88f;border-radius:50%;background:#2c2925;color:#fbf8f2;opacity:.9;font:15px Manrope;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;padding:0;box-shadow:0 3px 12px #392a1d20;transition:transform .2s,opacity .2s}
+.secret-unlock:hover{opacity:1;transform:translateY(-2px)}
 .unlock-modal{position:fixed;inset:0;z-index:120;display:none;align-items:center;justify-content:center;padding:18px;background:rgba(32,26,20,.62);backdrop-filter:blur(12px)}
 .unlock-modal.open{display:flex}
 .unlock-box{width:min(360px,94vw);padding:26px;background:#fbf8f4;border:1px solid #d7c8b5;box-shadow:0 25px 80px #392a1d40}
